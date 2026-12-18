@@ -1,0 +1,93 @@
+{
+  "sample": true,
+  "updated": "2026-12-18T07:00:00-05:00",
+  "feeds": {
+    "local": {
+      "sections": [
+        {
+          "title": "County government",
+          "items": [
+            {
+              "tag": "gov",
+              "title": "Sample: County Council decision summary goes here",
+              "summary": "After each Council meeting the pipeline reads the agenda and minutes and writes a short summary of what was decided, tagged to the districts it affects.",
+              "source": "Richland County Council",
+              "url": "https://richlandcountysc.gov/Government/County-Council",
+              "areas": [
+                "council-5"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Schools",
+          "items": [
+            {
+              "tag": "school",
+              "title": "Sample: Richland One board update goes here",
+              "summary": "Board votes, closures and calendar changes for one district show only to readers who pick that district.",
+              "source": "Richland One",
+              "url": "https://www.richlandone.org",
+              "areas": [
+                "richland-one"
+              ]
+            },
+            {
+              "tag": "school",
+              "title": "Sample: Richland Two announcement goes here",
+              "summary": "Items tagged to Richland Two appear when that district or All is selected.",
+              "source": "Richland Two",
+              "url": "https://www.richland2.org",
+              "areas": [
+                "richland-two"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Public safety",
+          "items": [
+            {
+              "tag": "alert",
+              "title": "Sample: Countywide alert goes here",
+              "summary": "Countywide items appear under every area choice.",
+              "source": "Richland County Sheriff's Department",
+              "url": "https://www.rcsd.net",
+              "areas": [
+                "all"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "travel": {
+      "sections": [
+        {
+          "title": "Baseball",
+          "items": [
+            {
+              "tag": "baseball",
+              "title": "Sample: Upcoming tournament in West Columbia or East Cobb",
+              "summary": "Dates, age divisions, venue and registration deadline, pulled from the organizer's public schedule page.",
+              "source": "Perfect Game",
+              "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=24696"
+            }
+          ]
+        },
+        {
+          "title": "Soccer",
+          "items": [
+            {
+              "tag": "soccer",
+              "title": "Sample: Soccer showcase or league update goes here",
+              "summary": "Showcases, league schedule changes and field alerts for the Columbia and Atlanta areas.",
+              "source": "Club and league sites",
+              "url": "https://www.perfectgame.org"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
