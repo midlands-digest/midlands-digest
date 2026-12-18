@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Midlands Digest</title>
+<meta name="theme-color" content="#12302a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{
+  --ink:#14201d; --paper:#f4f6f2; --rule:#cfd6cf; --pine:#12302a; --muted:#56655f;
+  --alert:#b3342a; --clay:#a8641f; --field:#2c6e55; --amber:#d9a441;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ink:#e7ede9; --paper:#0f1a17; --rule:#2a3a35; --pine:#0b1411; --muted:#9bada5; --alert:#ef7d70; --clay:#e0a465; --field:#6cc1a1; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.5}
+body{padding-bottom:env(safe-area-inset-bottom)}
+header{background:var(--pine);color:#f4f6f2;padding:calc(14px + env(safe-area-inset-top)) 18px 0}
+.mast{font-family:var(--serif);font-size:1.6rem;font-weight:700;letter-spacing:.01em;margin:0}
+.dateline{font-size:.8rem;opacity:.75;margin:2px 0 12px}
+nav{display:flex;gap:4px}
+nav button{flex:1;background:transparent;color:#f4f6f2;border:0;padding:11px 4px 10px;font:inherit;font-size:.95rem;border-bottom:3px solid transparent;opacity:.7}
+nav button[aria-selected="true"]{opacity:1;border-bottom-color:var(--amber);font-weight:600}
+nav button:focus-visible{outline:2px solid var(--amber);outline-offset:-2px}
+main{max-width:680px;margin:0 auto;padding:6px 18px 40px}
+.sample{margin:14px 0 0;padding:8px 12px;border:1px dashed var(--clay);color:var(--clay);font-size:.85rem}
+h2{font-family:var(--serif);font-size:1.05rem;margin:26px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.item{padding:14px 0 14px 14px;border-bottom:1px solid var(--rule);border-left:4px solid var(--rule);margin-left:0}
+.item[data-tag="alert"]{border-left-color:var(--alert)}
+.item[data-tag="gov"]{border-left-color:var(--pine)}
+.item[data-tag="school"]{border-left-color:var(--clay)}
+.item[data-tag="baseball"],.item[data-tag="soccer"]{border-left-color:var(--field)}
+.item h3{font-family:var(--serif);font-size:1.08rem;line-height:1.3;margin:0 0 4px}
+.item p{margin:0 0 6px;max-width:62ch}
+.meta{font-size:.8rem;color:var(--muted)}
+.meta a{color:inherit}
+.empty{padding:30px 0;color:var(--muted)}
+.area{display:block;margin:16px 0 0;font-size:.9rem;color:var(--muted)}
+.area select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);padding:8px;margin-left:6px;max-width:100%}
+#install{display:none;margin:14px 0 0;padding:10px 12px;background:var(--pine);color:#f4f6f2;border:0;font:inherit;width:100%;text-align:left}
+#ios{display:none;margin:14px 0 0;padding:10px 12px;border:1px solid var(--rule);font-size:.9rem}
+footer{padding:18px;text-align:center;font-size:.78rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1 class="mast">Midlands Digest</h1>
+  <p class="dateline" id="dateline"></p>
+  <nav role="tablist" aria-label="Digest sections">
+    <button role="tab" id="t-local" aria-selected="true" data-feed="local">Richland County</button>
+    <button role="tab" id="t-travel" aria-selected="false" data-feed="travel">Travel ball</button>
+  </nav>
+</header>
+<main>
+  <label class="area">Show news for <select id="area"><option value="all">All of Richland County</option><optgroup label="School districts"><option value="richland-one">Richland One</option><option value="richland-two">Richland Two</option><option value="lex-rich-5">Lexington-Richland 5</option></optgroup><optgroup label="County Council districts"><option value="council-1">District 1</option><option value="council-2">District 2</option><option value="council-3">District 3</option><option value="council-4">District 4</option><option value="council-5">District 5</option><option value="council-6">District 6</option><option value="council-7">District 7</option><option value="council-8">District 8</option><option value="council-9">District 9</option><option value="council-10">District 10</option><option value="council-11">District 11</option></optgroup></select></label>
+  <button id="install">Add Midlands Digest to your home screen</button>
+  <div id="ios">On iPhone: tap Share, then Add to Home Screen.</div>
+  <div id="sample" class="sample" hidden>Sample content. The daily pipeline replaces this with real summaries.</div>
+  <div id="feed" role="tabpanel" aria-live="polite"></div>
+</main>
+<footer>Summaries are written by AI from public sources. Follow the links for the full story.</footer>
+<script>
+const feedEl = document.getElementById("feed");
+let data = null, current = "local";
+let area = "all";
+try { area = localStorage.getItem("area") || "all"; } catch(e) {}
+
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+async function load(){
+  try {
+    const r = await fetch("data/digest.json", {cache:"no-store"});
+    data = await r.json();
+    document.getElementById("sample").hidden = !data.sample;
+    document.getElementById("dateline").textContent = "Updated " + new Date(data.updated).toLocaleString([], {weekday:"long", month:"short", day:"numeric", hour:"numeric", minute:"2-digit"});
+  } catch(e) {
+    feedEl.innerHTML = '<p class="empty">The digest could not load. Check your connection and reopen the app.</p>';
+    return;
+  }
+  render();
+}
+
+function render(){
+  const feed = data.feeds[current];
+  if (!feed || !feed.sections.length) { feedEl.innerHTML = '<p class="empty">Nothing new yet. The next update will appear here.</p>'; return; }
+  const show = it => area === "all" || (it.areas || ["all"]).some(a => a === area || a === "all");
+  const sections = feed.sections.map(sec => ({title: sec.title, items: sec.items.filter(show)})).filter(sec => sec.items.length);
+  if (!sections.length) { feedEl.innerHTML = '<p class="empty">Nothing for this area yet. Choose "All of Richland County" to see everything.</p>'; return; }
+  feedEl.innerHTML = sections.map(sec => `
+    <h2>${esc(sec.title)}</h2>
+    ${sec.items.map(it => `
+      <article class="item" data-tag="${esc(it.tag)}">
+        <h3>${esc(it.title)}</h3>
+        <p>${esc(it.summary)}</p>
+        <div class="meta">${esc(it.source)} · <a href="${esc(it.url)}" target="_blank" rel="noopener">Read the original</a></div>
+      </article>`).join("")}
+  `).join("");
+}
+
+const sel = document.getElementById("area"); sel.value = area;
+sel.addEventListener("change", () => { area = sel.value; try { localStorage.setItem("area", area); } catch(e) {} if (data) render(); });
+
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  current = b.dataset.feed;
+  document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
+  if (data) render();
+}));
+
+let deferred;
+window.addEventListener("beforeinstallprompt", e => {
+  e.preventDefault(); deferred = e;
+  const btn = document.getElementById("install"); btn.style.display = "block";
+  btn.onclick = async () => { deferred.prompt(); await deferred.userChoice; btn.style.display = "none"; };
+});
+const isIOS = /iphone|ipad/i.test(navigator.userAgent) && !navigator.standalone;
+if (isIOS) document.getElementById("ios").style.display = "block";
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+load();
+</script>
+</body>
+</html>

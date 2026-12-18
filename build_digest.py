@@ -1,0 +1,73 @@
+"""Fetch public sources, have Claude summarize them, and write data/digest.json.
+
+Setup:  pip install requests beautifulsoup4 feedparser pypdf anthropic
+Env:    ANTHROPIC_API_KEY (required), MODEL (optional), AUTO_PUBLISH=1 to skip the approval step.
+
+Without AUTO_PUBLISH the result is written to data/pending.json. Rename it to digest.json to approve it.
+"""
+import json, os, io, datetime, pathlib, requests, feedparser
+from urllib.parse import urljoin
+from pypdf import PdfReader
+from bs4 import BeautifulSoup
+import anthropic
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
+client = anthropic.Anthropic()
+HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: set-your-email@example.com)"}
+
+def fetch_text(src):
+    r = requests.get(src["url"], headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    if src["type"] == "rss":
+        feed = feedparser.parse(r.text)
+        return "\n".join(f"{e.get('title','')} - {e.get('summary','')} ({e.get('link','')})" for e in feed.entries[:15])
+    soup = BeautifulSoup(r.text, "html.parser")
+    if src["type"] == "pdf_list":
+        # Find PDF links on a listing page and read the newest one (first match on the page).
+        links = [urljoin(src["url"], a["href"]) for a in soup.find_all("a", href=True)
+                 if a["href"].lower().endswith(".pdf") and src.get("link_filter", "") in a["href"]]
+        if not links: return ""
+        pdf = requests.get(links[0], headers=HEADERS, timeout=60); pdf.raise_for_status()
+        return " ".join(pg.extract_text() or "" for pg in PdfReader(io.BytesIO(pdf.content)).pages)[:12000]
+    for t in soup(["script", "style", "nav", "footer"]): t.decompose()
+    return soup.get_text(" ", strip=True)[:12000]
+
+PROMPT = """You write a short daily digest for local readers. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
+Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain.
+Return only JSON: a list of {"title": str, "summary": str, "url": str, "areas": [str]}.
+For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists. Return [] if nothing qualifies.
+Source name: %s
+Source text:
+%s"""
+
+def summarize(src, text):
+    default = json.dumps(src.get("areas", ["all"]))
+    msg = client.messages.create(model=MODEL, max_tokens=1200,
+        messages=[{"role": "user", "content": PROMPT % (default, src["name"], text)}])
+    raw = msg.content[0].text.strip().removeprefix("```json").removesuffix("```").strip()
+    try: return json.loads(raw)
+    except json.JSONDecodeError: return []
+
+def main():
+    sources = json.loads((ROOT / "pipeline" / "sources.json").read_text())
+    out = {"sample": False, "updated": datetime.datetime.now().astimezone().isoformat(), "feeds": {}}
+    for feed, srcs in sources.items():
+        if feed.startswith("_"): continue
+        sections = {}
+        for src in srcs:
+            try:
+                items = summarize(src, fetch_text(src))
+            except Exception as e:
+                print(f"skip {src['name']}: {e}"); continue
+            for it in items:
+                it.update(source=src["name"], tag=src["tag"])
+                it.setdefault("url", src["url"]); it.setdefault("areas", src.get("areas", ["all"]))
+                sections.setdefault(src["section"], []).append(it)
+        out["feeds"][feed] = {"sections": [{"title": t, "items": i} for t, i in sections.items()]}
+    target = "digest.json" if os.environ.get("AUTO_PUBLISH") == "1" else "pending.json"
+    (ROOT / "data" / target).write_text(json.dumps(out, indent=2))
+    print("wrote data/" + target)
+
+if __name__ == "__main__":
+    main()
