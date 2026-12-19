@@ -1,9 +1,10 @@
 """Fetch public sources, have Claude summarize them, and write data/digest.json.
 
-Setup:  pip install requests beautifulsoup4 feedparser pypdf anthropic
-Env:    ANTHROPIC_API_KEY (required), MODEL (optional), AUTO_PUBLISH=1 to skip the approval step.
+Env:  ANTHROPIC_API_KEY (required), MODEL (optional), CONTACT (optional, added to the bot's User-Agent),
+      AUTO_PUBLISH=1 to publish without the approval step.
 
-Without AUTO_PUBLISH the result is written to data/pending.json. Rename it to digest.json to approve it.
+Without AUTO_PUBLISH the result goes to data/pending.json. Rename it to digest.json to approve it.
+With AUTO_PUBLISH=1 a thin run (fewer than MIN_ITEMS items) is still held back in pending.json.
 """
 import json, os, io, datetime, pathlib, requests, feedparser
 from urllib.parse import urljoin
@@ -13,8 +14,10 @@ import anthropic
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
+MIN_ITEMS = 8
 client = anthropic.Anthropic()
-HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: chip.n.daniels@gmail.com)"}
+_contact = os.environ.get("CONTACT", "")
+HEADERS = {"User-Agent": "MidlandsDigestBot/1.0" + (f" (+contact: {_contact})" if _contact else "")}
 
 
 def pdf_text(url, pages=8, limit=5000):
@@ -24,28 +27,6 @@ def pdf_text(url, pages=8, limit=5000):
     return " ".join((pg.extract_text() or "") for pg in reader.pages[:pages])[:limit]
 
 
-def meeting_list_text(soup, src):
-    pages = []
-    for a in soup.find_all("a", href=True):
-        h = urljoin(src["url"], a["href"])
-        if "/Meetings/20" in h and h not in pages:
-            pages.append(h)
-    parts = []
-    for page in pages[:6]:
-        try:
-            mp = requests.get(page, headers=HEADERS, timeout=30)
-            mp.raise_for_status()
-            ms = BeautifulSoup(mp.text, "html.parser")
-            pdfs = [urljoin(page, a["href"]) for a in ms.find_all("a", href=True)
-                    if ".pdf" in a["href"].lower()]
-            if not pdfs:
-                continue
-            parts.append("MEETING PAGE URL: " + page + "\n" + pdf_text(pdfs[0]))
-        except Exception as e:
-            print("  meeting skip " + page + ": " + str(e))
-    return "\n\n".join(parts)[:12000]
-
-
 def fetch_text(src):
     r = requests.get(src["url"], headers=HEADERS, timeout=30)
     r.raise_for_status()
@@ -53,8 +34,6 @@ def fetch_text(src):
         feed = feedparser.parse(r.text)
         return "\n".join(f"{e.get('title','')} - {e.get('summary','')} ({e.get('link','')})" for e in feed.entries[:15])
     soup = BeautifulSoup(r.text, "html.parser")
-    if src["type"] == "meeting_list":
-        return meeting_list_text(soup, src)
     if src["type"] == "pdf_list":
         links = [urljoin(src["url"], a["href"]) for a in soup.find_all("a", href=True)
                  if a["href"].lower().endswith(".pdf") and src.get("link_filter", "") in a["href"]]
@@ -69,7 +48,7 @@ def fetch_text(src):
 PROMPT = """You write a short daily digest for local readers. Today's date is %s. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
 Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain. Skip events that ended before today's date. If an event date has no year, assume its next upcoming occurrence and do not skip it for that reason. Skip promotions, discounts and advertising; only include events, deadlines and announcements. Do not state facts about an organization (such as where it is headquartered) unless the source text says so.
 Return only JSON: a list of {"title": str, "summary": str, "url": str, "areas": [str]}.
-For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists (for meeting text, use the MEETING PAGE URL). Return [] if nothing qualifies.
+For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists. Return [] if nothing qualifies.
 Source name: %s
 Source text:
 %s"""
@@ -106,9 +85,14 @@ def main():
                 it.setdefault("areas", src.get("areas", ["all"]))
                 sections.setdefault(src["section"], []).append(it)
         out["feeds"][feed] = {"sections": [{"title": t, "items": i} for t, i in sections.items()]}
-    target = "digest.json" if os.environ.get("AUTO_PUBLISH") == "1" else "pending.json"
+    total = sum(len(s["items"]) for f in out["feeds"].values() for s in f["sections"])
+    auto = os.environ.get("AUTO_PUBLISH") == "1"
+    if auto and total < MIN_ITEMS:
+        print(f"only {total} items (minimum {MIN_ITEMS}); holding this run in pending.json")
+        auto = False
+    target = "digest.json" if auto else "pending.json"
     (ROOT / "data" / target).write_text(json.dumps(out, indent=2))
-    print("wrote data/" + target)
+    print(f"wrote data/{target} ({total} items)")
 
 
 if __name__ == "__main__":
