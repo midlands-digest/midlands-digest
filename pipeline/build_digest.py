@@ -44,7 +44,7 @@ Source text:
 def summarize(src, text):
     default = json.dumps(src.get("areas", ["all"]))
     msg = client.messages.create(model=MODEL, max_tokens=4000,
-       messages=[{"role": "user", "content": PROMPT % (default, src["name"], text)}])
+     messages=[{"role": "user", "content": PROMPT % (datetime.date.today().isoformat(), default, src["name"], text)}])
     raw = "".join(b.text for b in msg.content if b.type == "text").strip().removeprefix("```json").removesuffix("```").strip()
     try: return json.loads(raw)
     except json.JSONDecodeError: return []
