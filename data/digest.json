@@ -1,61 +1,44 @@
 {
-  "sample": true,
-  "updated": "2026-12-18T07:00:00-05:00",
+  "sample": false,
+  "updated": "2026-12-19T01:28:58.056004+00:00",
   "feeds": {
     "local": {
       "sections": [
         {
-          "title": "County government",
+          "title": "City news",
           "items": [
             {
-              "tag": "gov",
-              "title": "Sample: County Council decision summary goes here",
-              "summary": "After each Council meeting the pipeline reads the agenda and minutes and writes a short summary of what was decided, tagged to the districts it affects.",
-              "source": "Richland County Council",
-              "url": "https://richlandcountysc.gov/Government/County-Council",
+              "title": "Local Artist's Holiday Market at Finlay Park this weekend",
+              "summary": "Handmade goods from local artists are on sale at Finlay Park on December 19-20. The market returns Monday, December 21, alongside the Winter Solstice lantern event.",
+              "url": "https://www.columbiasc.gov/",
               "areas": [
-                "council-5"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Schools",
-          "items": [
-            {
-              "tag": "school",
-              "title": "Sample: Richland One board update goes here",
-              "summary": "Board votes, closures and calendar changes for one district show only to readers who pick that district.",
-              "source": "Richland One",
-              "url": "https://www.richlandone.org",
-              "areas": [
-                "richland-one"
-              ]
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
             },
             {
-              "tag": "school",
-              "title": "Sample: Richland Two announcement goes here",
-              "summary": "Items tagged to Richland Two appear when that district or All is selected.",
-              "source": "Richland Two",
-              "url": "https://www.richland2.org",
+              "title": "Columbia seeks residents for Housing Authority board",
+              "summary": "The city is taking applications for two open seats on the Columbia Housing Authority Board of Commissioners. It is looking for qualified, engaged residents to fill them.",
+              "url": "https://www.columbiasc.gov/",
               "areas": [
-                "richland-two"
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Public safety",
-          "items": [
-            {
-              "tag": "alert",
-              "title": "Sample: Countywide alert goes here",
-              "summary": "Countywide items appear under every area choice.",
-              "source": "Richland County Sheriff's Department",
-              "url": "https://www.rcsd.net",
-              "areas": [
+                "richland-one",
                 "all"
-              ]
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
+            },
+            {
+              "title": "Toolkit helps parents spot and report illegal vaping products",
+              "summary": "The city has shared a new online resource to help parents, families and community members recognize illegal vaping products. It also explains how to report them.",
+              "url": "https://www.columbiasc.gov/",
+              "areas": [
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
             }
           ]
         }
@@ -64,26 +47,77 @@
     "travel": {
       "sections": [
         {
-          "title": "Baseball",
-          "items": [
-            {
-              "tag": "baseball",
-              "title": "Sample: Upcoming tournament in West Columbia or East Cobb",
-              "summary": "Dates, age divisions, venue and registration deadline, pulled from the organizer's public schedule page.",
-              "source": "Perfect Game",
-              "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=24696"
-            }
-          ]
-        },
-        {
           "title": "Soccer",
           "items": [
             {
-              "tag": "soccer",
-              "title": "Sample: Soccer showcase or league update goes here",
-              "summary": "Showcases, league schedule changes and field alerts for the Columbia and Atlanta areas.",
-              "source": "Club and league sites",
-              "url": "https://www.perfectgame.org"
+              "title": "Boys State Cup and Presidents Cup finals this weekend",
+              "summary": "Georgia Soccer's boys finals for the State Cup and Presidents Cup are scheduled for Dec. 19-20, 2026, so they are happening now. The listing doesn't give a venue.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "Savannah Elite Cup set for February 2027",
+              "summary": "The sanctioned-tournament calendar already lists the Savannah Elite Cup for Feb. 6-7, 2027. Families planning ahead can pencil in those dates.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "Recreational Atlanta Season Finale returns in May 2027",
+              "summary": "The 15th annual Atlanta Season Finale, a recreational event, is listed for May 15-16, 2027. It is on the state's sanctioned tournament calendar.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "PlayMetrics chosen as Georgia Soccer's membership platform",
+              "summary": "Georgia Soccer has picked PlayMetrics to run its membership and competition operations. The organization says the aim is a modern, unified experience for its members.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "US Youth Soccer to join U.S. Soccer",
+              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The organizations describe it as a way to bring them closer together and invest in the sport.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "Georgia Soccer launches 'Soccer for All' access push",
+              "summary": "Georgia Soccer has named SDH Network its official media partner as it begins a statewide effort to widen access to the sport through Soccer for All. The campaign centers on the idea that every player deserves a team.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "New statewide youth soccer alliance starts with the 2026\u201327 season",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed the South Carolina Premier Alliance, a statewide competition platform for top boys' and girls' teams that began with the 2026\u201327 season. It also serves as a qualifying league for State Cup and aims to raise coaching education and operating standards across participating clubs.",
+              "url": "https://www.scunited.org",
+              "areas": [
+                "all"
+              ],
+              "source": "South Carolina United FC",
+              "tag": "soccer"
             }
           ]
         }
