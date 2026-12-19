@@ -108,6 +108,7 @@ sel.addEventListener("change", () => { area = sel.value; try { localStorage.setI
 
 document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
   current = b.dataset.feed;
+    document.querySelector(".area").style.display = current === "travel" ? "none" : "block";
   document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-selected", x === b));
   if (data) render();
 }));
