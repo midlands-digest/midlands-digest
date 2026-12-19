@@ -1,7 +1,7 @@
 {
   "_note": "Working sources. Sites that return 403 or 404 to the bot block automated visits and are left out on purpose.",
   "local": [
-    {"name": "City of Columbia", "url": "https://www.columbiasc.gov", "type": "html", "section": "City news", "tag": "gov", "areas": ["richland-one", "all"], "verified": true}
+    {"name": "City of Columbia press releases", "url": "https://columbiasc.gov/category/press-releases/feed/", "type": "rss", "section": "City news", "tag": "gov", "areas": ["all"], "verified": true}
   ],
   "travel": [
     {"name": "Perfect Game: Atlanta youth events", "url": "https://www.perfectgame.org/Schedule/FeaturedEvents.aspx?fid=364", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": true},
