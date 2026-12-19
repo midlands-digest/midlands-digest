@@ -14,7 +14,38 @@ import anthropic
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 client = anthropic.Anthropic()
-HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: midlanddigest@gmail.com)"}
+HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: chip.n.daniels@gmail.com)"}
+
+
+def pdf_text(url, pages=8, limit=5000):
+    r = requests.get(url, headers=HEADERS, timeout=120)
+    r.raise_for_status()
+    reader = PdfReader(io.BytesIO(r.content))
+    return " ".join((pg.extract_text() or "") for pg in reader.pages[:pages])[:limit]
+
+
+def meeting_list_text(soup, src):
+    pages = []
+    for a in soup.find_all("a", href=True):
+        h = urljoin(src["url"], a["href"])
+        if "/Meetings/20" in h and h not in pages:
+            pages.append(h)
+    parts = []
+    for page in pages[:src.get("max_meetings", 3)]:
+        try:
+            mp = requests.get(page, headers=HEADERS, timeout=30)
+            mp.raise_for_status()
+            ms = BeautifulSoup(mp.text, "html.parser")
+            pdfs = [urljoin(page, a["href"]) for a in ms.find_all("a", href=True)
+                    if ".pdf" in a["href"].lower()]
+            if not pdfs:
+                continue
+            parts.append("MEETING PAGE URL: " + page + "\n" + pdf_text(pdfs[0]))
+        except Exception as e:
+            print("  meeting skip " + page + ": " + str(e))
+    return "\n\n".join(parts)
+
+
 def fetch_text(src):
     r = requests.get(src["url"], headers=HEADERS, timeout=30)
     r.raise_for_status()
@@ -22,62 +53,52 @@ def fetch_text(src):
         feed = feedparser.parse(r.text)
         return "\n".join(f"{e.get('title','')} - {e.get('summary','')} ({e.get('link','')})" for e in feed.entries[:15])
     soup = BeautifulSoup(r.text, "html.parser")
+    if src["type"] == "meeting_list":
+        return meeting_list_text(soup, src)
     if src["type"] == "pdf_list":
-        # Find PDF links on a listing page and read the newest one (first match on the page).
         links = [urljoin(src["url"], a["href"]) for a in soup.find_all("a", href=True)
                  if a["href"].lower().endswith(".pdf") and src.get("link_filter", "") in a["href"]]
-        if not links: return ""
-        pdf = requests.get(links[0], headers=HEADERS, timeout=60); pdf.raise_for_status()
-        return " ".join(pg.extract_text() or "" for pg in PdfReader(io.BytesIO(pdf.content)).pages)[:12000]
-        if src["type"] == "meeting_list":
-        pages = []
-        for a in soup.find_all("a", href=True):
-            h = urljoin(src["url"], a["href"])
-            if "/Meetings/20" in h and h not in pages: pages.append(h)
-        parts = []
-        for page in pages[:src.get("max_meetings", 3)]:
-            try:
-                mp = requests.get(page, headers=HEADERS, timeout=30); mp.raise_for_status()
-                ms = BeautifulSoup(mp.text, "html.parser")
-                pdfs = [urljoin(page, a["href"]) for a in ms.find_all("a", href=True) if ".pdf" in a["href"].lower()]
-                if not pdfs: continue
-                pdf = requests.get(pdfs[0], headers=HEADERS, timeout=120); pdf.raise_for_status()
-                reader = PdfReader(io.BytesIO(pdf.content))
-                txt = " ".join((pg.extract_text() or "") for pg in reader.pages[:8])[:5000]
-                parts.append(f"MEETING PAGE URL: {page}\n{txt}")
-            except Exception as e:
-                print(f"  meeting skip {page}: {e}")
-        return "\n\n".join(parts)
-    for t in soup(["script", "style", "nav", "footer"]): t.decompose()
+        if not links:
+            return ""
+        return pdf_text(links[0], pages=1000, limit=12000)
+    for t in soup(["script", "style", "nav", "footer"]):
+        t.decompose()
     return soup.get_text(" ", strip=True)[:12000]
+
 
 PROMPT = """You write a short daily digest for local readers. Today's date is %s. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
 Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain. Skip events that ended before today's date.
 Return only JSON: a list of {"title": str, "summary": str, "url": str, "areas": [str]}.
-For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists. Return [] if nothing qualifies.
+For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists (for meeting text, use the MEETING PAGE URL). Return [] if nothing qualifies.
 Source name: %s
 Source text:
 %s"""
 
+
 def summarize(src, text):
     default = json.dumps(src.get("areas", ["all"]))
     msg = client.messages.create(model=MODEL, max_tokens=4000,
-     messages=[{"role": "user", "content": PROMPT % (datetime.date.today().isoformat(), default, src["name"], text)}])
+        messages=[{"role": "user", "content": PROMPT % (datetime.date.today().isoformat(), default, src["name"], text)}])
     raw = "".join(b.text for b in msg.content if b.type == "text").strip().removeprefix("```json").removesuffix("```").strip()
-    try: return json.loads(raw)
-    except json.JSONDecodeError: return []
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        return []
+
 
 def main():
     sources = json.loads((ROOT / "pipeline" / "sources.json").read_text())
     out = {"sample": False, "updated": datetime.datetime.now().astimezone().isoformat(), "feeds": {}}
     for feed, srcs in sources.items():
-        if feed.startswith("_"): continue
+        if feed.startswith("_"):
+            continue
         sections = {}
         for src in srcs:
             try:
                 items = summarize(src, fetch_text(src))
             except Exception as e:
-                print(f"skip {src['name']}: {e}"); continue
+                print(f"skip {src['name']}: {e}")
+                continue
             print(f"{src['name']}: {len(items)} items")
             for it in items:
                 it.update(source=src["name"], tag=src["tag"])
@@ -88,6 +109,7 @@ def main():
     target = "digest.json" if os.environ.get("AUTO_PUBLISH") == "1" else "pending.json"
     (ROOT / "data" / target).write_text(json.dumps(out, indent=2))
     print("wrote data/" + target)
+
 
 if __name__ == "__main__":
     main()
