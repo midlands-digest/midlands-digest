@@ -14,7 +14,7 @@ import anthropic
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 client = anthropic.Anthropic()
-HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: set-your-email@example.com)"}
+HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: set-your-chip.n.daniels@gmail.com)"}
 
 def fetch_text(src):
     r = requests.get(src["url"], headers=HEADERS, timeout=30)
@@ -43,7 +43,7 @@ Source text:
 
 def summarize(src, text):
     default = json.dumps(src.get("areas", ["all"]))
-    msg = client.messages.create(model=MODEL, max_tokens=1200,
+    msg = client.messages.create(model=MODEL, max_tokens=4000,
         messages=[{"role": "user", "content": PROMPT % (default, src["name"], text)}])
     raw = "".join(b.text for b in msg.content if b.type == "text").strip().removeprefix("```json").removesuffix("```").strip()
     try: return json.loads(raw)
