@@ -31,7 +31,7 @@ def meeting_list_text(soup, src):
         if "/Meetings/20" in h and h not in pages:
             pages.append(h)
     parts = []
-    for page in pages[:src.get("max_meetings", 3)]:
+    for page in pages[:6]:
         try:
             mp = requests.get(page, headers=HEADERS, timeout=30)
             mp.raise_for_status()
@@ -43,7 +43,7 @@ def meeting_list_text(soup, src):
             parts.append("MEETING PAGE URL: " + page + "\n" + pdf_text(pdfs[0]))
         except Exception as e:
             print("  meeting skip " + page + ": " + str(e))
-    return "\n\n".join(parts)
+    return "\n\n".join(parts)[:12000]
 
 
 def fetch_text(src):
