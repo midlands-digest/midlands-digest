@@ -1,12 +1,77 @@
 {
   "sample": false,
-  "updated": "2026-12-19T00:15:13.330151+00:00",
+  "updated": "2026-12-19T00:45:29.840512+00:00",
   "feeds": {
     "local": {
-      "sections": []
+      "sections": [
+        {
+          "title": "City news",
+          "items": [
+            {
+              "title": "Local artists' holiday market returns to Finlay Park",
+              "summary": "Handmade goods from local artists are on sale at Finlay Park's second annual holiday market. It runs weekends December 12-13 and 19-20, plus Monday, December 21, which is the day of the Winter Solstice lantern event.",
+              "url": "https://www.columbiasc.gov/",
+              "areas": [
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
+            },
+            {
+              "title": "Leaf drop-off containers available again this season",
+              "summary": "The city's Solid Waste Division has brought back its yearly option of dropping off bagged leaves at designated containers around Columbia. Check the city's leaf collection announcement for the list of locations.",
+              "url": "https://www.columbiasc.gov/",
+              "areas": [
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
+            },
+            {
+              "title": "Columbia seeks residents for Housing Authority board",
+              "summary": "The city is looking for qualified, engaged residents to apply for two open seats on the Columbia Housing Authority Board of Commissioners. Interested residents can find the details in the city's press release.",
+              "url": "https://www.columbiasc.gov/",
+              "areas": [
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
+            }
+          ]
+        }
+      ]
     },
     "travel": {
-      "sections": []
+      "sections": [
+        {
+          "title": "Soccer",
+          "items": [
+            {
+              "title": "New South Carolina Premier Alliance to start for top youth soccer teams",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed a statewide competition platform for top boys' and girls' teams, beginning with the 2026\u201327 season. It is also a qualifying league for State Cup, with a direct pathway to the National 1 League starting in 2027\u201328.",
+              "url": "",
+              "areas": [
+                "all"
+              ],
+              "source": "South Carolina United FC",
+              "tag": "soccer"
+            },
+            {
+              "title": "SC United FC names Adrian Pinasco director of player performance and analysis",
+              "summary": "Pinasco has been promoted to lead the club's use of video analysis, match evaluation, individual player feedback and performance data across its competitive teams. He will work with Apex Performance to combine physical testing with the club's other player development measures.",
+              "url": "",
+              "areas": [
+                "all"
+              ],
+              "source": "South Carolina United FC",
+              "tag": "soccer"
+            }
+          ]
+        }
+      ]
     }
   }
 }
