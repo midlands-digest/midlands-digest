@@ -54,14 +54,16 @@ def main():
     for feed, srcs in sources.items():
         if feed.startswith("_"): continue
         sections = {}
-               for src in srcs:
+        for src in srcs:
             try:
                 items = summarize(src, fetch_text(src))
             except Exception as e:
                 print(f"skip {src['name']}: {e}"); continue
             print(f"{src['name']}: {len(items)} items")
+            for it in items:
                 it.update(source=src["name"], tag=src["tag"])
-                it.setdefault("url", src["url"]); it.setdefault("areas", src.get("areas", ["all"]))
+                it["url"] = it.get("url") or src["url"]
+                it.setdefault("areas", src.get("areas", ["all"]))
                 sections.setdefault(src["section"], []).append(it)
         out["feeds"][feed] = {"sections": [{"title": t, "items": i} for t, i in sections.items()]}
     target = "digest.json" if os.environ.get("AUTO_PUBLISH") == "1" else "pending.json"
