@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T00:45:29.840512+00:00",
+  "updated": "2026-12-19T01:28:58.056004+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -8,19 +8,8 @@
           "title": "City news",
           "items": [
             {
-              "title": "Local artists' holiday market returns to Finlay Park",
-              "summary": "Handmade goods from local artists are on sale at Finlay Park's second annual holiday market. It runs weekends December 12-13 and 19-20, plus Monday, December 21, which is the day of the Winter Solstice lantern event.",
-              "url": "https://www.columbiasc.gov/",
-              "areas": [
-                "richland-one",
-                "all"
-              ],
-              "source": "City of Columbia",
-              "tag": "gov"
-            },
-            {
-              "title": "Leaf drop-off containers available again this season",
-              "summary": "The city's Solid Waste Division has brought back its yearly option of dropping off bagged leaves at designated containers around Columbia. Check the city's leaf collection announcement for the list of locations.",
+              "title": "Local Artist's Holiday Market at Finlay Park this weekend",
+              "summary": "Handmade goods from local artists are on sale at Finlay Park on December 19-20. The market returns Monday, December 21, alongside the Winter Solstice lantern event.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -31,7 +20,18 @@
             },
             {
               "title": "Columbia seeks residents for Housing Authority board",
-              "summary": "The city is looking for qualified, engaged residents to apply for two open seats on the Columbia Housing Authority Board of Commissioners. Interested residents can find the details in the city's press release.",
+              "summary": "The city is taking applications for two open seats on the Columbia Housing Authority Board of Commissioners. It is looking for qualified, engaged residents to fill them.",
+              "url": "https://www.columbiasc.gov/",
+              "areas": [
+                "richland-one",
+                "all"
+              ],
+              "source": "City of Columbia",
+              "tag": "gov"
+            },
+            {
+              "title": "Toolkit helps parents spot and report illegal vaping products",
+              "summary": "The city has shared a new online resource to help parents, families and community members recognize illegal vaping products. It also explains how to report them.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -50,19 +50,69 @@
           "title": "Soccer",
           "items": [
             {
-              "title": "New South Carolina Premier Alliance to start for top youth soccer teams",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed a statewide competition platform for top boys' and girls' teams, beginning with the 2026\u201327 season. It is also a qualifying league for State Cup, with a direct pathway to the National 1 League starting in 2027\u201328.",
-              "url": "",
+              "title": "Boys State Cup and Presidents Cup finals this weekend",
+              "summary": "Georgia Soccer's boys finals for the State Cup and Presidents Cup are scheduled for Dec. 19-20, 2026, so they are happening now. The listing doesn't give a venue.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
               "areas": [
                 "all"
               ],
-              "source": "South Carolina United FC",
+              "source": "Georgia Soccer sanctioned tournaments",
               "tag": "soccer"
             },
             {
-              "title": "SC United FC names Adrian Pinasco director of player performance and analysis",
-              "summary": "Pinasco has been promoted to lead the club's use of video analysis, match evaluation, individual player feedback and performance data across its competitive teams. He will work with Apex Performance to combine physical testing with the club's other player development measures.",
-              "url": "",
+              "title": "Savannah Elite Cup set for February 2027",
+              "summary": "The sanctioned-tournament calendar already lists the Savannah Elite Cup for Feb. 6-7, 2027. Families planning ahead can pencil in those dates.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "Recreational Atlanta Season Finale returns in May 2027",
+              "summary": "The 15th annual Atlanta Season Finale, a recreational event, is listed for May 15-16, 2027. It is on the state's sanctioned tournament calendar.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "PlayMetrics chosen as Georgia Soccer's membership platform",
+              "summary": "Georgia Soccer has picked PlayMetrics to run its membership and competition operations. The organization says the aim is a modern, unified experience for its members.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "US Youth Soccer to join U.S. Soccer",
+              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The organizations describe it as a way to bring them closer together and invest in the sport.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "Georgia Soccer launches 'Soccer for All' access push",
+              "summary": "Georgia Soccer has named SDH Network its official media partner as it begins a statewide effort to widen access to the sport through Soccer for All. The campaign centers on the idea that every player deserves a team.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
+              "title": "New statewide youth soccer alliance starts with the 2026\u201327 season",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed the South Carolina Premier Alliance, a statewide competition platform for top boys' and girls' teams that began with the 2026\u201327 season. It also serves as a qualifying league for State Cup and aims to raise coaching education and operating standards across participating clubs.",
+              "url": "https://www.scunited.org",
               "areas": [
                 "all"
               ],
