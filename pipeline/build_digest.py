@@ -55,12 +55,12 @@ def main():
     for feed, srcs in sources.items():
         if feed.startswith("_"): continue
         sections = {}
-        for src in srcs:
+               for src in srcs:
             try:
                 items = summarize(src, fetch_text(src))
             except Exception as e:
                 print(f"skip {src['name']}: {e}"); continue
-            for it in items:
+            print(f"{src['name']}: {len(items)} items")
                 it.update(source=src["name"], tag=src["tag"])
                 it.setdefault("url", src["url"]); it.setdefault("areas", src.get("areas", ["all"]))
                 sections.setdefault(src["section"], []).append(it)
