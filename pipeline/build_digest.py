@@ -67,7 +67,7 @@ def fetch_text(src):
 
 
 PROMPT = """You write a short daily digest for local readers. Today's date is %s. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
-Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain. Skip events that ended before today's date. If an event date has no year, assume its next upcoming occurrence and do not skip it for that reason.  Skip promotions, discounts and advertising; only include events, deadlines and announcements. Do not state facts about an organization (such as where it is headquartered) unless the source text says so.
+Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain. Skip events that ended before today's date. If an event date has no year, assume its next upcoming occurrence and do not skip it for that reason. Skip promotions, discounts and advertising; only include events, deadlines and announcements. Do not state facts about an organization (such as where it is headquartered) unless the source text says so.
 Return only JSON: a list of {"title": str, "summary": str, "url": str, "areas": [str]}.
 For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists (for meeting text, use the MEETING PAGE URL). Return [] if nothing qualifies.
 Source name: %s
