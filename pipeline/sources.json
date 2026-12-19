@@ -6,7 +6,9 @@
     {"name": "Richland County Sheriff's Department", "url": "https://www.rcsd.net", "type": "html", "section": "Public safety", "tag": "alert", "areas": ["all"], "verified": true}
   ],
   "travel": [
-    {"name": "Perfect Game: Columbia area events", "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=25344", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
+    {"name": "Perfect Game: Atlanta Sunday Series (East Cobb)", "url": "https://www.perfectgame.org/Events/Default.aspx?event=141230", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
+    {"name": "Perfect Game: 10U National World Series (Atlanta)", "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=26048", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
+    {"name": "Perfect Game: 8U National World Series (Atlanta)", "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=26051", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
     {"name": "USSSA South Carolina: Lexington and Columbia", "url": "https://scbaseball.usssa.com/lexington-columbia-events", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
     {"name": "USSSA Georgia baseball events", "url": "https://gabaseball.usssa.com/", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
     {"name": "Georgia Soccer sanctioned tournaments", "url": "https://www.georgiasoccer.org/sanctioned-tournaments", "type": "html", "section": "Soccer", "tag": "soccer", "areas": ["all"], "verified": true},
