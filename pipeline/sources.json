@@ -1,7 +1,7 @@
 {
   "_note": "Working sources from the first run. Sites that return 403 block automated visits and are left out on purpose.",
   "local": [
-    {"name": "Richland County Council agendas and minutes", "url": "https://www.richlandcountysc.gov/Government/County-Council/Agendas-Minutes-Actions", "type": "pdf_list", "link_filter": "Agendas", "section": "County government", "tag": "gov", "areas": ["all"], "verified": true},
+    {"name": "Richland County Council meetings", "url": "https://www.richlandcountysc.gov/Government/County-Council/Agendas-Minutes-Actions", "type": "meeting_list", "max_meetings": 3, "section": "County government", "tag": "gov", "areas": ["all"], "verified": true},
     {"name": "Richland County Planning Commission", "url": "https://www.richlandcountysc.gov/Government/Get-Involved/Boards-and-Committees/Planning-Commission", "type": "html", "section": "Growth and zoning", "tag": "gov", "areas": ["all"], "verified": true},
     {"name": "City of Columbia", "url": "https://www.columbiasc.gov", "type": "html", "section": "City news", "tag": "gov", "areas": ["richland-one", "all"], "verified": true},
     {"name": "Richland County Sheriff's Department", "url": "https://www.rcsd.net", "type": "html", "section": "Public safety", "tag": "alert", "areas": ["all"], "verified": true}
