@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T06:01:31.675444+00:00",
+  "updated": "2026-12-19T06:05:15.953254+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -9,7 +9,7 @@
           "items": [
             {
               "title": "City seeks residents for Columbia Housing Authority board",
-              "summary": "The City of Columbia is looking for residents who would serve as commissioners on the Columbia Housing Authority board. Anyone interested should check the city's announcement for details.",
+              "summary": "The City of Columbia is looking for residents who want to serve as commissioners on the Columbia Housing Authority board. Interested residents should check the city's announcement for details.",
               "url": "https://columbiasc.gov/city-of-columbia-seeks-residents-to-serve-on-the-columbia-housing-authority-board-of-commissioners/",
               "areas": [
                 "all"
@@ -18,8 +18,8 @@
               "tag": "gov"
             },
             {
-              "title": "Leaf collection locations posted by city Solid Waste Division",
-              "summary": "The city's Solid Waste Division has put out a list of locations for leaf collection. Check the city's post to find the spots.",
+              "title": "Leaf collection locations posted by Solid Waste Division",
+              "summary": "The city's Solid Waste Division has put out a list of places where leaves are being collected. Check the posting to find the location closest to you.",
               "url": "https://columbiasc.gov/city-of-columbia-solid-waste-division-leaf-collection-locations-18/",
               "areas": [
                 "all"
@@ -28,14 +28,29 @@
               "tag": "gov"
             },
             {
-              "title": "Dominion Energy tree trimming continues on 2026 schedule",
-              "summary": "The city says Dominion Energy will keep doing its tree trimming work as planned for 2026. Residents can see the city's notice for more information.",
-              "url": "https://columbiasc.gov/dominion-energy-to-continue-performing-tree-trimming-activities-as-scheduled-for-2026-10/",
+              "title": "Maintenance workshop planned for homebuyers",
+              "summary": "The city's Community Development Department will host a workshop on home maintenance for homebuyers. See the city's announcement for the details.",
+              "url": "https://columbiasc.gov/city-of-columbia-community-development-department-to-host-a-maintenance-workshop-for-homebuyers/",
               "areas": [
                 "all"
               ],
               "source": "City of Columbia press releases",
               "tag": "gov"
+            }
+          ]
+        },
+        {
+          "title": "Local news",
+          "items": [
+            {
+              "title": "Columbia mayor sets date for 2027 State of the City address",
+              "summary": "Mayor Daniel Rickenmann has announced when he will deliver the 2027 State of the City address. The date is not in the excerpt, so check the linked article for details.",
+              "url": "https://www.abccolumbia.com/2026/12/18/mayor-rickenmann-to-have-state-of-the-city-address/",
+              "areas": [
+                "all"
+              ],
+              "source": "ABC Columbia local news",
+              "tag": "news"
             }
           ]
         }
@@ -44,11 +59,76 @@
     "travel": {
       "sections": [
         {
+          "title": "Baseball",
+          "items": [
+            {
+              "title": "Youth baseball season opener in Marietta, GA (Feb 19-21)",
+              "summary": "The 2027 PG Southeast Spring Season Opener runs Feb 19-21 in Marietta, Georgia, with divisions from 8U to 14U. Registration closes at 5 PM Eastern on Friday, Feb 12, or sooner if a division fills, and teams that haven't paid by then are dropped.",
+              "url": "https://www.perfectgame.org",
+              "areas": [
+                "all"
+              ],
+              "source": "Perfect Game: Atlanta youth events",
+              "tag": "baseball"
+            },
+            {
+              "title": "PG Southeast Spring Frost tournament, Feb 26-28",
+              "summary": "This Marietta, Georgia, tournament has divisions for ages 8U through 14U. Teams must register by 5 PM Eastern on Friday, Feb 19, unless a division sells out first, and unpaid teams are removed from the field.",
+              "url": "https://www.perfectgame.org",
+              "areas": [
+                "all"
+              ],
+              "source": "Perfect Game: Atlanta youth events",
+              "tag": "baseball"
+            },
+            {
+              "title": "PG For the Kids Classic, Mar 5-7",
+              "summary": "Youth teams in the 8U to 14U age groups can enter this Marietta, Georgia, event on Mar 5-7. The registration deadline is 5 PM Eastern on Friday, Feb 26, or earlier if a division sells out.",
+              "url": "https://www.perfectgame.org",
+              "areas": [
+                "all"
+              ],
+              "source": "Perfect Game: Atlanta youth events",
+              "tag": "baseball"
+            }
+          ]
+        },
+        {
           "title": "Soccer",
           "items": [
             {
-              "title": "US Youth Soccer to join U.S. Soccer",
-              "summary": "U.S. Soccer and US Youth Soccer announced that US Youth Soccer will become part of U.S. Soccer. The two organizations say the move will bring them closer together.",
+              "title": "Georgia Soccer boys' State Cup and Presidents Cup finals",
+              "summary": "The boys' finals for the Georgia Soccer State Cup and Presidents Cup are scheduled for December 19-20, 2026, so they are happening this weekend. The girls' finals were held a week earlier.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "Savannah Elite Cup set for February 2027",
+              "summary": "Georgia Soccer lists the Savannah Elite Cup as a sanctioned tournament on February 6-7, 2027. Families planning for the winter-spring season can add it to their calendars.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "15th Annual Atlanta Season Finale for recreational teams",
+              "summary": "The recreational-level Atlanta Season Finale is listed for May 15-16, 2027, as a sanctioned event. It is the 15th annual edition.",
+              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer sanctioned tournaments",
+              "tag": "soccer"
+            },
+            {
+              "title": "US Youth Soccer to become part of U.S. Soccer",
+              "summary": "U.S. Soccer and US Youth Soccer announced that US Youth Soccer will join U.S. Soccer, bringing the two organizations closer together. The stated aim is to invest in and strengthen soccer across the country.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -57,8 +137,8 @@
               "tag": "soccer"
             },
             {
-              "title": "PlayMetrics chosen as Georgia Soccer's operations platform",
-              "summary": "Georgia Soccer announced on August 12, 2026 that PlayMetrics will be its platform for membership and competition operations. The association says the goal is a more modern, unified experience for members.",
+              "title": "PlayMetrics chosen as Georgia Soccer's membership and competition platform",
+              "summary": "On August 12, 2026, Georgia Soccer named PlayMetrics its platform for running membership and competition operations. The organization says the change is meant to give members a more modern, unified experience.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -67,18 +147,8 @@
               "tag": "soccer"
             },
             {
-              "title": "Georgia Soccer launches statewide 'Soccer for All' push",
-              "summary": "Georgia Soccer has named SDH Network its official media partner as it begins a statewide effort to widen access to the sport. The campaign is called Soccer for All.",
-              "url": "https://www.georgiasoccer.org/news/",
-              "areas": [
-                "all"
-              ],
-              "source": "Georgia Soccer news",
-              "tag": "soccer"
-            },
-            {
-              "title": "New South Carolina Premier Alliance starts with the 2026\u201327 season",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed a statewide competition platform for competitive boys' and girls' teams, beginning with the 2026\u20132027 season. It is meant to give a direct route into the National 1 League from 2027\u20132028 and will act as a qualifying league for State Cup.",
+              "title": "New statewide youth soccer alliance set for the 2026\u201327 season",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed the South Carolina Premier Alliance, a statewide platform for competitive boys' and girls' teams that begins with the 2026\u201327 season. It is meant to give in-state players a direct route into the National 1 League starting in 2027\u201328.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
@@ -87,8 +157,8 @@
               "tag": "soccer"
             },
             {
-              "title": "SC United FC names new Director of Player Performance and Analysis",
-              "summary": "The club has promoted Adrian Pinasco to lead its player performance work, including video review, individual player feedback and performance data for its competitive teams. He will also work with Apex Performance to combine physical testing with technical and tactical evaluation.",
+              "title": "SC United FC names a Director of Player Performance and Analysis",
+              "summary": "Adrian Pinasco has been promoted to lead the club's player performance work, including video analysis, match evaluation and individual feedback for players on the competitive pathway. He will also work with Apex Performance to combine physical testing with technical and tactical evaluation.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
