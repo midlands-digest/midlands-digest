@@ -14,8 +14,7 @@ import anthropic
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get("MODEL", "claude-sonnet-5-5")
 client = anthropic.Anthropic()
-HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: set-your-chip.n.daniels@gmail.com)"}
-
+HEADERS = {"User-Agent": "MidlandsDigestBot/1.0 (+contact: midlanddigest@gmail.com)"}
 def fetch_text(src):
     r = requests.get(src["url"], headers=HEADERS, timeout=30)
     r.raise_for_status()
