@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T05:48:15.113887+00:00",
+  "updated": "2026-12-19T06:01:31.675444+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -8,36 +8,33 @@
           "title": "City news",
           "items": [
             {
-              "title": "Local artists' holiday market at Finlay Park this weekend",
-              "summary": "The second annual market, featuring handmade goods from local artists, runs today and tomorrow (Dec. 19-20) at Finlay Park. It returns Monday, Dec. 21, alongside the Winter Solstice lantern event.",
-              "url": "https://www.columbiasc.gov/",
+              "title": "City seeks residents for Columbia Housing Authority board",
+              "summary": "The City of Columbia is looking for residents who would serve as commissioners on the Columbia Housing Authority board. Anyone interested should check the city's announcement for details.",
+              "url": "https://columbiasc.gov/city-of-columbia-seeks-residents-to-serve-on-the-columbia-housing-authority-board-of-commissioners/",
               "areas": [
-                "richland-one",
                 "all"
               ],
-              "source": "City of Columbia",
+              "source": "City of Columbia press releases",
               "tag": "gov"
             },
             {
-              "title": "Two openings on the Columbia Housing Authority Board",
-              "summary": "The City of Columbia is looking for engaged residents to apply for two vacant seats on the Columbia Housing Authority Board of Commissioners. The city's press release has the application details.",
-              "url": "https://www.columbiasc.gov/",
+              "title": "Leaf collection locations posted by city Solid Waste Division",
+              "summary": "The city's Solid Waste Division has put out a list of locations for leaf collection. Check the city's post to find the spots.",
+              "url": "https://columbiasc.gov/city-of-columbia-solid-waste-division-leaf-collection-locations-18/",
               "areas": [
-                "richland-one",
                 "all"
               ],
-              "source": "City of Columbia",
+              "source": "City of Columbia press releases",
               "tag": "gov"
             },
             {
-              "title": "Vote for Songbird Festival by Dec. 21",
-              "summary": "Songbird Festival is a nominee for Best New Festival in USA TODAY 10BEST's Readers' Choice Awards. Voting is open until December 21.",
-              "url": "https://www.columbiasc.gov/",
+              "title": "Dominion Energy tree trimming continues on 2026 schedule",
+              "summary": "The city says Dominion Energy will keep doing its tree trimming work as planned for 2026. Residents can see the city's notice for more information.",
+              "url": "https://columbiasc.gov/dominion-energy-to-continue-performing-tree-trimming-activities-as-scheduled-for-2026-10/",
               "areas": [
-                "richland-one",
                 "all"
               ],
-              "source": "City of Columbia",
+              "source": "City of Columbia press releases",
               "tag": "gov"
             }
           ]
@@ -47,46 +44,11 @@
     "travel": {
       "sections": [
         {
-          "title": "Baseball",
-          "items": [
-            {
-              "title": "Youth baseball: Southeast Spring Season Opener in Marietta, GA",
-              "summary": "This tournament for ages 8U through 14U runs Feb. 19-21, 2027 in Marietta, Georgia. Registration is set to close at 5 PM EST on Feb. 12, sooner if a division sells out, and teams that haven't paid by then will be dropped.",
-              "url": "https://www.perfectgame.org",
-              "areas": [
-                "all"
-              ],
-              "source": "Perfect Game: Atlanta youth events",
-              "tag": "baseball"
-            },
-            {
-              "title": "Youth baseball: Southeast Spring Frost in Marietta, GA",
-              "summary": "Teams in the 8U to 14U age groups can play in this Marietta, Georgia event on Feb. 26-28, 2027. Registration closes at 5 PM EST on Feb. 19, or earlier if a division fills, and unpaid teams will be removed.",
-              "url": "https://www.perfectgame.org",
-              "areas": [
-                "all"
-              ],
-              "source": "Perfect Game: Atlanta youth events",
-              "tag": "baseball"
-            },
-            {
-              "title": "Youth baseball: For the Kids Classic in Marietta, GA",
-              "summary": "This event for ages 8U through 14U takes place March 5-7, 2027 in Marietta, Georgia. Teams need to register by 5 PM EST on Feb. 26, unless their division sells out first, and unpaid teams will be removed.",
-              "url": "https://www.perfectgame.org",
-              "areas": [
-                "all"
-              ],
-              "source": "Perfect Game: Atlanta youth events",
-              "tag": "baseball"
-            }
-          ]
-        },
-        {
           "title": "Soccer",
           "items": [
             {
               "title": "US Youth Soccer to join U.S. Soccer",
-              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The two organizations say the change will bring them closer together to invest in the sport.",
+              "summary": "U.S. Soccer and US Youth Soccer announced that US Youth Soccer will become part of U.S. Soccer. The two organizations say the move will bring them closer together.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -95,8 +57,8 @@
               "tag": "soccer"
             },
             {
-              "title": "Georgia Soccer picks PlayMetrics as its membership and competition platform",
-              "summary": "Georgia Soccer named PlayMetrics its platform for managing membership and competition operations, in an announcement dated August 12, 2026. The organization says the move is meant to give members a more modern, unified experience.",
+              "title": "PlayMetrics chosen as Georgia Soccer's operations platform",
+              "summary": "Georgia Soccer announced on August 12, 2026 that PlayMetrics will be its platform for membership and competition operations. The association says the goal is a more modern, unified experience for members.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -105,38 +67,18 @@
               "tag": "soccer"
             },
             {
-              "title": "Girls Invitational College Showcase set for early February 2027",
-              "summary": "Maryland United FC is listed as host of a sanctioned girls college showcase on Feb. 6-7, 2027. Ian Abrey is named as tournament director, and sanctioning documents are available on the listing page.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
+              "title": "Georgia Soccer launches statewide 'Soccer for All' push",
+              "summary": "Georgia Soccer has named SDH Network its official media partner as it begins a statewide effort to widen access to the sport. The campaign is called Soccer for All.",
+              "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
               ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
+              "source": "Georgia Soccer news",
               "tag": "soccer"
             },
             {
-              "title": "Boys Invitational College Showcase scheduled for Feb. 20-21, 2027",
-              "summary": "The boys version of the Maryland United FC college showcase is sanctioned for Feb. 20-21, 2027. The listing names Ian Abrey as tournament director and Barry Lawrence as lead assignor.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
-              "areas": [
-                "all"
-              ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
-              "tag": "soccer"
-            },
-            {
-              "title": "Spring Kickoff Classic small-sided tournament planned for March 2027",
-              "summary": "Sandy Spring Soccer Club is listed as host of a sanctioned small-sided event on March 13-14, 2027. Justin Reid is the tournament director, and sanctioning paperwork can be downloaded from the listing.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
-              "areas": [
-                "all"
-              ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
-              "tag": "soccer"
-            },
-            {
-              "title": "New statewide youth soccer platform, the South Carolina Premier Alliance, starts this season",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed a statewide competitive platform for boys' and girls' teams, starting with the 2026\u20132027 season. It is meant to give top in-state players a direct route into the National 1 League beginning in 2027\u20132028.",
+              "title": "New South Carolina Premier Alliance starts with the 2026\u201327 season",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed a statewide competition platform for competitive boys' and girls' teams, beginning with the 2026\u20132027 season. It is meant to give a direct route into the National 1 League from 2027\u20132028 and will act as a qualifying league for State Cup.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
@@ -145,8 +87,8 @@
               "tag": "soccer"
             },
             {
-              "title": "SC United FC names Adrian Pinasco Director of Player Performance and Analysis",
-              "summary": "The Columbia-based club has promoted coach Adrian Pinasco to a new role overseeing video review, match evaluation, individual player feedback and performance data for its competitive teams. He will work with Apex Performance to combine physical testing with technical and tactical development.",
+              "title": "SC United FC names new Director of Player Performance and Analysis",
+              "summary": "The club has promoted Adrian Pinasco to lead its player performance work, including video review, individual player feedback and performance data for its competitive teams. He will also work with Apex Performance to combine physical testing with technical and tactical evaluation.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
