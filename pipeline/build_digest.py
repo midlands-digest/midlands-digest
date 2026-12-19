@@ -29,6 +29,25 @@ def fetch_text(src):
         if not links: return ""
         pdf = requests.get(links[0], headers=HEADERS, timeout=60); pdf.raise_for_status()
         return " ".join(pg.extract_text() or "" for pg in PdfReader(io.BytesIO(pdf.content)).pages)[:12000]
+        if src["type"] == "meeting_list":
+        pages = []
+        for a in soup.find_all("a", href=True):
+            h = urljoin(src["url"], a["href"])
+            if "/Meetings/20" in h and h not in pages: pages.append(h)
+        parts = []
+        for page in pages[:src.get("max_meetings", 3)]:
+            try:
+                mp = requests.get(page, headers=HEADERS, timeout=30); mp.raise_for_status()
+                ms = BeautifulSoup(mp.text, "html.parser")
+                pdfs = [urljoin(page, a["href"]) for a in ms.find_all("a", href=True) if ".pdf" in a["href"].lower()]
+                if not pdfs: continue
+                pdf = requests.get(pdfs[0], headers=HEADERS, timeout=120); pdf.raise_for_status()
+                reader = PdfReader(io.BytesIO(pdf.content))
+                txt = " ".join((pg.extract_text() or "") for pg in reader.pages[:8])[:5000]
+                parts.append(f"MEETING PAGE URL: {page}\n{txt}")
+            except Exception as e:
+                print(f"  meeting skip {page}: {e}")
+        return "\n\n".join(parts)
     for t in soup(["script", "style", "nav", "footer"]): t.decompose()
     return soup.get_text(" ", strip=True)[:12000]
 
