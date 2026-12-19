@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T02:05:29.147092+00:00",
+  "updated": "2026-12-19T02:14:39.988276+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -8,7 +8,7 @@
           "title": "City news",
           "items": [
             {
-              "title": "Local Artist's Holiday Market returns to Finlay Park",
+              "title": "Local artists' holiday market continues at Finlay Park",
               "summary": "Shoppers can buy handmade goods from local artists at Finlay Park this weekend, December 19-20. The market also runs Monday, December 21, alongside the Winter Solstice lantern event.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
@@ -19,8 +19,8 @@
               "tag": "gov"
             },
             {
-              "title": "Two seats open on the Columbia Housing Authority board",
-              "summary": "The City is looking for engaged, qualified residents to apply for two openings on the Columbia Housing Authority Board of Commissioners.",
+              "title": "Columbia seeks applicants for two Housing Authority board seats",
+              "summary": "The city is looking for qualified, engaged residents to fill two open seats on the Columbia Housing Authority Board of Commissioners. Interested residents can apply through the city.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -30,8 +30,8 @@
               "tag": "gov"
             },
             {
-              "title": "Online toolkit helps families spot and report illegal vaping products",
-              "summary": "The City has shared a new online resource to help parents, families and community members recognize illegal vaping products and report them.",
+              "title": "Leaf drop-off containers available through city Solid Waste Division",
+              "summary": "The city's annual leaf collection option has returned, so residents can drop off bagged leaves at designated container sites around Columbia. The Solid Waste Division has posted the list of locations.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -50,8 +50,8 @@
           "title": "Soccer",
           "items": [
             {
-              "title": "Georgia Soccer boys' State Cup and Presidents Cup finals",
-              "summary": "The boys' finals for Georgia Soccer's State Cup and Presidents Cup run Dec. 19-20, 2026, so they begin today. The source does not give a venue.",
+              "title": "Boys State Cup and Presidents Cup finals this weekend",
+              "summary": "Georgia Soccer's boys finals for the State Cup and Presidents Cup are scheduled for Dec. 19-20, 2026, so they are happening now. The girls finals were held the previous weekend.",
               "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -61,7 +61,7 @@
             },
             {
               "title": "Savannah Elite Cup returns in February 2027",
-              "summary": "Georgia Soccer lists a sanctioned Savannah Elite Cup tournament for Feb. 6-7, 2027. Teams can put the dates on their calendars now.",
+              "summary": "The sanctioned Savannah Elite Cup is listed for Feb. 6-7, 2027. It is the first tournament on the calendar for 2027.",
               "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -71,7 +71,7 @@
             },
             {
               "title": "Recreational Atlanta Season Finale set for May 2027",
-              "summary": "The 15th annual Atlanta Season Finale, a recreational event, is listed for May 15-16, 2027.",
+              "summary": "The 15th annual Atlanta Season Finale, a tournament for recreational teams, is scheduled for May 15-16, 2027. It is a sanctioned event on Georgia Soccer's list.",
               "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -80,8 +80,18 @@
               "tag": "soccer"
             },
             {
+              "title": "PlayMetrics chosen as Georgia Soccer's operations platform",
+              "summary": "Georgia Soccer has selected PlayMetrics as the platform for running its membership and competition operations, announced August 12, 2026. The organization says the change is meant to give members a more modern, unified experience.",
+              "url": "https://www.georgiasoccer.org/news/",
+              "areas": [
+                "all"
+              ],
+              "source": "Georgia Soccer news",
+              "tag": "soccer"
+            },
+            {
               "title": "US Youth Soccer to join U.S. Soccer",
-              "summary": "U.S. Soccer and US Youth Soccer announced that US Youth Soccer will become part of U.S. Soccer. The stated aim is to bring the two organizations closer and invest in the sport's growth in America.",
+              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The two organizations will work more closely together to invest in the sport's growth in America.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -90,8 +100,8 @@
               "tag": "soccer"
             },
             {
-              "title": "Georgia Soccer picks PlayMetrics as its operations platform",
-              "summary": "Georgia Soccer has chosen PlayMetrics to run membership and competition operations. The association says the change is meant to give members a more modern, unified experience.",
+              "title": "Georgia Soccer launches 'Soccer for All' access push",
+              "summary": "Georgia Soccer has named SDH Network its official media partner. The partnership kicks off a statewide Soccer for All effort to widen access to the game.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -100,49 +110,19 @@
               "tag": "soccer"
             },
             {
-              "title": "Georgia Soccer launches \"Soccer for All\" access push",
-              "summary": "Georgia Soccer has named SDH Network its official media partner. The partnership starts a statewide effort to widen access to the sport under the Soccer for All banner.",
-              "url": "https://www.georgiasoccer.org/news/",
+              "title": "New South Carolina Premier Alliance for top youth soccer teams",
+              "summary": "SCYSA, CESA and SC United FC have formed a statewide competitive platform for boys' and girls' teams, starting with the 2026\u20132027 season. It is meant to give top South Carolina players a pathway to the National 1 League (listed from 2027\u20132028) and to State Cup qualification without leaving the state.",
+              "url": "https://www.scunitedfc.com",
               "areas": [
                 "all"
               ],
-              "source": "Georgia Soccer news",
+              "source": "South Carolina United FC",
               "tag": "soccer"
             },
             {
-              "title": "Girls college showcase set for early February 2027",
-              "summary": "Maryland United FC is listed as host of the Girls Invitational College Showcase on Feb. 6-7, 2027. The event is on the USYS Maryland sanctioned tournament list, with Ian Abrey named as tournament director.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
-              "areas": [
-                "all"
-              ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
-              "tag": "soccer"
-            },
-            {
-              "title": "Boys college showcase coming Feb. 20-21, 2027",
-              "summary": "The Boys Invitational College Showcase, hosted by Maryland United FC, is scheduled for Feb. 20-21, 2027. It appears among the sanctioned tournaments for 2026-2027, and Ian Abrey is the tournament director.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
-              "areas": [
-                "all"
-              ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
-              "tag": "soccer"
-            },
-            {
-              "title": "Small-sided Spring Kickoff Classic in mid-March 2027",
-              "summary": "Sandy Spring Soccer Club has the Spring Kickoff Classic Small-sided listed for March 13-14, 2027. Justin Reid is named as tournament director.",
-              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
-              "areas": [
-                "all"
-              ],
-              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
-              "tag": "soccer"
-            },
-            {
-              "title": "New South Carolina Premier Alliance for top youth soccer teams starts this season",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed a statewide competitive platform for boys' and girls' teams, beginning with the 2026\u20132027 season. It is meant to give top in-state players a route to the National 1 League from 2027\u20132028, and it also serves as a qualifying league for State Cup.",
-              "url": "https://www.southcarolinaunitedfc.com",
+              "title": "SC United FC names a Director of Player Performance and Analysis",
+              "summary": "The club promoted coach Adrian Pinasco to a new role overseeing video analysis, match evaluation and individual player feedback across its competitive teams. He will also work with Apex Performance to bring physical testing and monitoring into the club's player development approach.",
+              "url": "https://www.scunitedfc.com",
               "areas": [
                 "all"
               ],
