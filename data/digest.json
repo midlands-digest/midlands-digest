@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T03:28:39.235684+00:00",
+  "updated": "2026-12-19T05:48:15.113887+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -8,8 +8,8 @@
           "title": "City news",
           "items": [
             {
-              "title": "Local Artist's Holiday Market at Finlay Park",
-              "summary": "The 2nd Annual Local Artist's Holiday Market, with hand-made items from local artists, continues at Finlay Park on December 19-20. It runs once more on Monday, December 21, alongside the Winter Solstice lantern event.",
+              "title": "Local artists' holiday market at Finlay Park this weekend",
+              "summary": "The second annual market, featuring handmade goods from local artists, runs today and tomorrow (Dec. 19-20) at Finlay Park. It returns Monday, Dec. 21, alongside the Winter Solstice lantern event.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -19,8 +19,8 @@
               "tag": "gov"
             },
             {
-              "title": "Two seats open on Columbia Housing Authority board",
-              "summary": "The City of Columbia is looking for engaged residents to apply for two open seats on the Columbia Housing Authority Board of Commissioners. The City also lists other board and commission openings on its website.",
+              "title": "Two openings on the Columbia Housing Authority Board",
+              "summary": "The City of Columbia is looking for engaged residents to apply for two vacant seats on the Columbia Housing Authority Board of Commissioners. The city's press release has the application details.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -30,8 +30,8 @@
               "tag": "gov"
             },
             {
-              "title": "Dominion Energy tree trimming Monday, Dec. 21",
-              "summary": "Dominion Energy plans to keep trimming trees along overhead utility lines in certain Columbia neighborhoods on Monday, December 21, from 7:30 a.m. to 6:00 p.m. Check the City's press release for the list of neighborhoods.",
+              "title": "Vote for Songbird Festival by Dec. 21",
+              "summary": "Songbird Festival is a nominee for Best New Festival in USA TODAY 10BEST's Readers' Choice Awards. Voting is open until December 21.",
               "url": "https://www.columbiasc.gov/",
               "areas": [
                 "richland-one",
@@ -50,8 +50,8 @@
           "title": "Baseball",
           "items": [
             {
-              "title": "PG Southeast Spring Season Opener, Feb 19-21 in Marietta, GA",
-              "summary": "Youth baseball teams in the 8U through 14U age groups can enter this tournament, which has 17 teams signed up so far. Registration closes at 5 PM EST on Friday, Feb 12, or earlier if a division fills, and unpaid teams will be dropped.",
+              "title": "Youth baseball: Southeast Spring Season Opener in Marietta, GA",
+              "summary": "This tournament for ages 8U through 14U runs Feb. 19-21, 2027 in Marietta, Georgia. Registration is set to close at 5 PM EST on Feb. 12, sooner if a division sells out, and teams that haven't paid by then will be dropped.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -60,8 +60,8 @@
               "tag": "baseball"
             },
             {
-              "title": "PG Southeast Spring Frost, Feb 26-28 in Marietta, GA",
-              "summary": "This weekend tournament in Marietta, GA has 53 teams entered so far and covers ages 8U to 14U. Teams need to register by 5 PM EST on Friday, Feb 19, and any team that hasn't paid by then will be removed.",
+              "title": "Youth baseball: Southeast Spring Frost in Marietta, GA",
+              "summary": "Teams in the 8U to 14U age groups can play in this Marietta, Georgia event on Feb. 26-28, 2027. Registration closes at 5 PM EST on Feb. 19, or earlier if a division fills, and unpaid teams will be removed.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -70,8 +70,8 @@
               "tag": "baseball"
             },
             {
-              "title": "PG For the Kids Classic, Mar 5-7 in Marietta, GA",
-              "summary": "Youth baseball teams ages 8U to 14U can play in this Marietta, GA event, which currently has 49 teams. The registration deadline is 5 PM EST on Friday, Feb 26, and teams that haven't paid by then will be removed.",
+              "title": "Youth baseball: For the Kids Classic in Marietta, GA",
+              "summary": "This event for ages 8U through 14U takes place March 5-7, 2027 in Marietta, Georgia. Teams need to register by 5 PM EST on Feb. 26, unless their division sells out first, and unpaid teams will be removed.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -85,38 +85,58 @@
           "title": "Soccer",
           "items": [
             {
-              "title": "Georgia Soccer boys State Cup and Presidents Cup finals this weekend",
-              "summary": "The boys' finals for the Georgia Soccer State Cup and Presidents Cup are scheduled for Dec. 19-20, 2026. The girls' finals were held a week earlier.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments",
+              "title": "US Youth Soccer to join U.S. Soccer",
+              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The two organizations say the change will bring them closer together to invest in the sport.",
+              "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
               ],
-              "source": "Georgia Soccer sanctioned tournaments",
+              "source": "Georgia Soccer news",
               "tag": "soccer"
             },
             {
-              "title": "Savannah Elite Cup set for February 2027",
-              "summary": "Georgia Soccer lists the Savannah Elite Cup as a sanctioned tournament on Feb. 6-7, 2027. Families planning youth soccer travel for early next year may want to note the dates.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments",
+              "title": "Georgia Soccer picks PlayMetrics as its membership and competition platform",
+              "summary": "Georgia Soccer named PlayMetrics its platform for managing membership and competition operations, in an announcement dated August 12, 2026. The organization says the move is meant to give members a more modern, unified experience.",
+              "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
               ],
-              "source": "Georgia Soccer sanctioned tournaments",
+              "source": "Georgia Soccer news",
               "tag": "soccer"
             },
             {
-              "title": "Recreational Atlanta Season Finale scheduled for May 2027",
-              "summary": "The 15th annual Atlanta Season Finale, a tournament for recreational teams, is on the sanctioned list for May 15-16, 2027. Rec-level families can use this to plan ahead for next spring.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments",
+              "title": "Girls Invitational College Showcase set for early February 2027",
+              "summary": "Maryland United FC is listed as host of a sanctioned girls college showcase on Feb. 6-7, 2027. Ian Abrey is named as tournament director, and sanctioning documents are available on the listing page.",
+              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
               "areas": [
                 "all"
               ],
-              "source": "Georgia Soccer sanctioned tournaments",
+              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
               "tag": "soccer"
             },
             {
-              "title": "New statewide youth soccer league, the South Carolina Premier Alliance, set for 2026\u201327",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC are launching a statewide competitive platform for boys' and girls' teams, starting with the 2026\u20132027 season. It is meant to give a direct route into the National 1 League from 2027\u20132028 and to serve as a qualifying league for State Cup.",
+              "title": "Boys Invitational College Showcase scheduled for Feb. 20-21, 2027",
+              "summary": "The boys version of the Maryland United FC college showcase is sanctioned for Feb. 20-21, 2027. The listing names Ian Abrey as tournament director and Barry Lawrence as lead assignor.",
+              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
+              "tag": "soccer"
+            },
+            {
+              "title": "Spring Kickoff Classic small-sided tournament planned for March 2027",
+              "summary": "Sandy Spring Soccer Club is listed as host of a sanctioned small-sided event on March 13-14, 2027. Justin Reid is the tournament director, and sanctioning paperwork can be downloaded from the listing.",
+              "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
+              "areas": [
+                "all"
+              ],
+              "source": "Soccer Association of Columbia tournaments (MSYSA list)",
+              "tag": "soccer"
+            },
+            {
+              "title": "New statewide youth soccer platform, the South Carolina Premier Alliance, starts this season",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed a statewide competitive platform for boys' and girls' teams, starting with the 2026\u20132027 season. It is meant to give top in-state players a direct route into the National 1 League beginning in 2027\u20132028.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
@@ -126,7 +146,7 @@
             },
             {
               "title": "SC United FC names Adrian Pinasco Director of Player Performance and Analysis",
-              "summary": "Pinasco will lead the club's video analysis, match evaluation and individual player feedback across its competitive pathway. He will also work with Apex Performance to add physical testing and monitoring to the club's player development approach.",
+              "summary": "The Columbia-based club has promoted coach Adrian Pinasco to a new role overseeing video review, match evaluation, individual player feedback and performance data for its competitive teams. He will work with Apex Performance to combine physical testing with technical and tactical development.",
               "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
