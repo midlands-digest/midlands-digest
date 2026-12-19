@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-19T02:14:39.988276+00:00",
+  "updated": "2026-12-19T02:22:43.826102+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -8,9 +8,9 @@
           "title": "City news",
           "items": [
             {
-              "title": "Local artists' holiday market continues at Finlay Park",
-              "summary": "Shoppers can buy handmade goods from local artists at Finlay Park this weekend, December 19-20. The market also runs Monday, December 21, alongside the Winter Solstice lantern event.",
-              "url": "https://www.columbiasc.gov/",
+              "title": "Local artist holiday market at Finlay Park continues through Dec. 21",
+              "summary": "Shoppers can buy handmade goods from local artists at Finlay Park this weekend, Dec. 19-20. The market also runs Monday, Dec. 21, alongside the Winter Solstice lantern event.",
+              "url": "https://www.columbiasc.gov",
               "areas": [
                 "richland-one",
                 "all"
@@ -20,8 +20,8 @@
             },
             {
               "title": "Columbia seeks applicants for two Housing Authority board seats",
-              "summary": "The city is looking for qualified, engaged residents to fill two open seats on the Columbia Housing Authority Board of Commissioners. Interested residents can apply through the city.",
-              "url": "https://www.columbiasc.gov/",
+              "summary": "The city is looking for engaged, qualified residents to fill two open spots on the Columbia Housing Authority Board of Commissioners. Interested residents can apply through the city.",
+              "url": "https://www.columbiasc.gov",
               "areas": [
                 "richland-one",
                 "all"
@@ -30,9 +30,9 @@
               "tag": "gov"
             },
             {
-              "title": "Leaf drop-off containers available through city Solid Waste Division",
-              "summary": "The city's annual leaf collection option has returned, so residents can drop off bagged leaves at designated container sites around Columbia. The Solid Waste Division has posted the list of locations.",
-              "url": "https://www.columbiasc.gov/",
+              "title": "Vote for Songbird Festival before Dec. 21",
+              "summary": "Songbird Festival is a nominee for Best New Festival in USA TODAY 10BEST's Readers' Choice Awards. Fans can vote until Dec. 21.",
+              "url": "https://www.columbiasc.gov",
               "areas": [
                 "richland-one",
                 "all"
@@ -51,8 +51,8 @@
           "items": [
             {
               "title": "Boys State Cup and Presidents Cup finals this weekend",
-              "summary": "Georgia Soccer's boys finals for the State Cup and Presidents Cup are scheduled for Dec. 19-20, 2026, so they are happening now. The girls finals were held the previous weekend.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "summary": "Georgia Soccer lists the boys' finals for its State Cup and Presidents Cup on Dec. 19-20, 2026. The girls' finals were played the previous weekend.",
+              "url": "https://www.georgiasoccer.org",
               "areas": [
                 "all"
               ],
@@ -61,8 +61,8 @@
             },
             {
               "title": "Savannah Elite Cup returns in February 2027",
-              "summary": "The sanctioned Savannah Elite Cup is listed for Feb. 6-7, 2027. It is the first tournament on the calendar for 2027.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "summary": "A sanctioned Savannah Elite Cup tournament is scheduled for Feb. 6-7, 2027. Teams and families can put the dates on their calendars now.",
+              "url": "https://www.georgiasoccer.org",
               "areas": [
                 "all"
               ],
@@ -71,8 +71,8 @@
             },
             {
               "title": "Recreational Atlanta Season Finale set for May 2027",
-              "summary": "The 15th annual Atlanta Season Finale, a tournament for recreational teams, is scheduled for May 15-16, 2027. It is a sanctioned event on Georgia Soccer's list.",
-              "url": "https://www.georgiasoccer.org/sanctioned-tournaments/",
+              "summary": "The 15th annual Atlanta Season Finale, for recreational teams, is listed for May 15-16, 2027.",
+              "url": "https://www.georgiasoccer.org",
               "areas": [
                 "all"
               ],
@@ -80,39 +80,9 @@
               "tag": "soccer"
             },
             {
-              "title": "PlayMetrics chosen as Georgia Soccer's operations platform",
-              "summary": "Georgia Soccer has selected PlayMetrics as the platform for running its membership and competition operations, announced August 12, 2026. The organization says the change is meant to give members a more modern, unified experience.",
-              "url": "https://www.georgiasoccer.org/news/",
-              "areas": [
-                "all"
-              ],
-              "source": "Georgia Soccer news",
-              "tag": "soccer"
-            },
-            {
-              "title": "US Youth Soccer to join U.S. Soccer",
-              "summary": "U.S. Soccer and US Youth Soccer have announced that US Youth Soccer will become part of U.S. Soccer. The two organizations will work more closely together to invest in the sport's growth in America.",
-              "url": "https://www.georgiasoccer.org/news/",
-              "areas": [
-                "all"
-              ],
-              "source": "Georgia Soccer news",
-              "tag": "soccer"
-            },
-            {
-              "title": "Georgia Soccer launches 'Soccer for All' access push",
-              "summary": "Georgia Soccer has named SDH Network its official media partner. The partnership kicks off a statewide Soccer for All effort to widen access to the game.",
-              "url": "https://www.georgiasoccer.org/news/",
-              "areas": [
-                "all"
-              ],
-              "source": "Georgia Soccer news",
-              "tag": "soccer"
-            },
-            {
-              "title": "New South Carolina Premier Alliance for top youth soccer teams",
-              "summary": "SCYSA, CESA and SC United FC have formed a statewide competitive platform for boys' and girls' teams, starting with the 2026\u20132027 season. It is meant to give top South Carolina players a pathway to the National 1 League (listed from 2027\u20132028) and to State Cup qualification without leaving the state.",
-              "url": "https://www.scunitedfc.com",
+              "title": "New statewide youth soccer league: South Carolina Premier Alliance",
+              "summary": "SCYSA, CESA and SC United FC have formed the South Carolina Premier Alliance, a statewide competitive platform for boys' and girls' teams that starts with the 2026\u20132027 season. It is meant to give top players a route to the National 1 League, beginning in 2027\u20132028, while they stay in South Carolina, and it also serves as a qualifying league for State Cup.",
+              "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
               ],
@@ -120,9 +90,9 @@
               "tag": "soccer"
             },
             {
-              "title": "SC United FC names a Director of Player Performance and Analysis",
-              "summary": "The club promoted coach Adrian Pinasco to a new role overseeing video analysis, match evaluation and individual player feedback across its competitive teams. He will also work with Apex Performance to bring physical testing and monitoring into the club's player development approach.",
-              "url": "https://www.scunitedfc.com",
+              "title": "SC United FC creates player performance and analysis director role",
+              "summary": "Adrian Pinasco has been promoted to Director of Player Performance and Analysis at SC United FC. He will oversee video analysis, player evaluations and feedback, and performance data across the club's competitive teams, working with Apex Performance on physical testing.",
+              "url": "https://www.southcarolinaunitedfc.com",
               "areas": [
                 "all"
               ],
