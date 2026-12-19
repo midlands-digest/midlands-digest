@@ -1,13 +1,14 @@
 {
-  "_note": "Working sources from the first run. Sites that return 403 block automated visits and are left out on purpose.",
+  "_note": "Working sources. Sites that return 403 or 404 to the bot block automated visits and are left out on purpose.",
   "local": [
-    {"name": "Richland County Council meetings", "url": "https://www.richlandcountysc.gov/Government/County-Council/Agendas-Minutes-Actions", "type": "meeting_list", "max_meetings": 3, "section": "County government", "tag": "gov", "areas": ["all"], "verified": true},
     {"name": "Richland County Planning Commission", "url": "https://www.richlandcountysc.gov/Government/Get-Involved/Boards-and-Committees/Planning-Commission", "type": "html", "section": "Growth and zoning", "tag": "gov", "areas": ["all"], "verified": true},
     {"name": "City of Columbia", "url": "https://www.columbiasc.gov", "type": "html", "section": "City news", "tag": "gov", "areas": ["richland-one", "all"], "verified": true},
     {"name": "Richland County Sheriff's Department", "url": "https://www.rcsd.net", "type": "html", "section": "Public safety", "tag": "alert", "areas": ["all"], "verified": true}
   ],
   "travel": [
-    {"name": "Perfect Game: Columbia area events", "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=24696", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": true},
+    {"name": "Perfect Game: Columbia area events", "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=25344", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
+    {"name": "USSSA South Carolina: Lexington and Columbia", "url": "https://scbaseball.usssa.com/lexington-columbia-events", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
+    {"name": "USSSA Georgia baseball events", "url": "https://gabaseball.usssa.com/", "type": "html", "section": "Baseball", "tag": "baseball", "areas": ["all"], "verified": false},
     {"name": "Georgia Soccer sanctioned tournaments", "url": "https://www.georgiasoccer.org/sanctioned-tournaments", "type": "html", "section": "Soccer", "tag": "soccer", "areas": ["all"], "verified": true},
     {"name": "Georgia Soccer news", "url": "https://www.georgiasoccer.org/news/", "type": "html", "section": "Soccer", "tag": "soccer", "areas": ["all"], "verified": true},
     {"name": "Soccer Association of Columbia tournaments (MSYSA list)", "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/", "type": "html", "section": "Soccer", "tag": "soccer", "areas": ["all"], "verified": true},
