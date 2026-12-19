@@ -33,8 +33,8 @@ def fetch_text(src):
     for t in soup(["script", "style", "nav", "footer"]): t.decompose()
     return soup.get_text(" ", strip=True)[:12000]
 
-PROMPT = """You write a short daily digest for local readers. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
-Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain.
+PROMPT = """You write a short daily digest for local readers. Today's date is %s. From the source text below, pick up to 3 items that are NEW and useful to residents or parents.
+Rules: summarize in your own words (max 2 sentences each), never copy sentences from the source, include only facts stated in the text, skip anything uncertain. Skip events that ended before today's date.
 Return only JSON: a list of {"title": str, "summary": str, "url": str, "areas": [str]}.
 For "areas" use only these values: "all", "richland-one", "richland-two", "lex-rich-5", "council-1" through "council-11". If the item names a county council district or one school district, list just those. Otherwise use %s. Use the source page URL if no better link exists. Return [] if nothing qualifies.
 Source name: %s
@@ -44,7 +44,7 @@ Source text:
 def summarize(src, text):
     default = json.dumps(src.get("areas", ["all"]))
     msg = client.messages.create(model=MODEL, max_tokens=4000,
-        messages=[{"role": "user", "content": PROMPT % (default, src["name"], text)}])
+       messages=[{"role": "user", "content": PROMPT % (default, src["name"], text)}])
     raw = "".join(b.text for b in msg.content if b.type == "text").strip().removeprefix("```json").removesuffix("```").strip()
     try: return json.loads(raw)
     except json.JSONDecodeError: return []
