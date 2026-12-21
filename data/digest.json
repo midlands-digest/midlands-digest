@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-20T11:24:36.842594+00:00",
+  "updated": "2026-12-21T11:40:23.776366+00:00",
   "feeds": {
     "local": {
       "sections": [
@@ -9,7 +9,7 @@
           "items": [
             {
               "title": "City seeks residents for Columbia Housing Authority board",
-              "summary": "The City of Columbia is looking for residents willing to serve as commissioners on the Columbia Housing Authority board. Interested residents should check the city's announcement for details.",
+              "summary": "The City of Columbia is looking for residents willing to serve as commissioners on the Columbia Housing Authority board. Interested residents can find details on the city's announcement page.",
               "url": "https://columbiasc.gov/city-of-columbia-seeks-residents-to-serve-on-the-columbia-housing-authority-board-of-commissioners/",
               "areas": [
                 "all"
@@ -19,7 +19,7 @@
             },
             {
               "title": "Leaf collection locations posted by city Solid Waste Division",
-              "summary": "Columbia's Solid Waste Division has published a list of places where leaves can be dropped off or collected. Check the city's page for the specific locations.",
+              "summary": "Columbia's Solid Waste Division has put out a list of places where leaves can be dropped off or collected. Check the city's page for the specific locations.",
               "url": "https://columbiasc.gov/city-of-columbia-solid-waste-division-leaf-collection-locations-18/",
               "areas": [
                 "all"
@@ -28,8 +28,8 @@
               "tag": "gov"
             },
             {
-              "title": "Dominion Energy tree trimming continues on its 2026 schedule",
-              "summary": "Dominion Energy will keep carrying out its planned tree trimming work as scheduled for 2026. Residents may see crews in their neighborhoods.",
+              "title": "Dominion Energy tree trimming to proceed on its 2026 schedule",
+              "summary": "Dominion Energy will keep carrying out its planned tree trimming work during 2026, according to the City of Columbia. Residents can see the city's notice for more information.",
               "url": "https://columbiasc.gov/dominion-energy-to-continue-performing-tree-trimming-activities-as-scheduled-for-2026-10/",
               "areas": [
                 "all"
@@ -44,7 +44,7 @@
           "items": [
             {
               "title": "Columbia mayor sets date for 2027 State of the City address",
-              "summary": "Mayor Daniel Rickenmann has announced the date of his 2027 State of the City speech. Check the linked story for the date.",
+              "summary": "Columbia Mayor Daniel Rickenmann has announced the date of his 2027 State of the City address. The specific date is in the linked article.",
               "url": "https://www.abccolumbia.com/2026/12/18/mayor-rickenmann-to-have-state-of-the-city-address/",
               "areas": [
                 "all"
@@ -62,8 +62,8 @@
           "title": "Baseball",
           "items": [
             {
-              "title": "PG Southeast Spring Season Opener, Marietta, GA (Feb 19-21, 2027)",
-              "summary": "This youth baseball tournament runs Feb 19-21 in Marietta, GA, with divisions from 8U through 14U. Registration closes at 5 PM EST on Feb 12 or earlier if a division sells out, and teams that haven't paid by then will be dropped.",
+              "title": "Youth baseball: Southeast Spring Season Opener, Feb. 19-21",
+              "summary": "This tournament runs Feb. 19-21, 2027, in Marietta, GA, with divisions from 8U to 14U. Registration is scheduled to close at 5 PM EST on Feb. 12, or sooner if a division sells out.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -72,8 +72,8 @@
               "tag": "baseball"
             },
             {
-              "title": "PG Southeast Super Regional NIT #1, Marietta, GA (Mar 12-14, 2027)",
-              "summary": "This tournament is for ages 8U-14U and is set for Mar 12-14 in Marietta, GA, with 126 teams listed so far. Winners of the 8-13U Major/Open divisions earn a bid to the 2027 PGI National Championship, provided at least four classified major teams are in the division. Winners of the 9-13 AA/AAA/Minor divisions earn a bid to the 2027 PG Futures National Championship. Registration closes at 5 PM EST on Mar 5.",
+              "title": "Youth baseball: Southeast Spring Frost, Feb. 26-28",
+              "summary": "Teams ages 8U through 14U can play in this Marietta, GA event on Feb. 26-28, 2027. Sign-ups are due by 5 PM EST on Feb. 19, and a division may close earlier if it fills up.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -82,8 +82,8 @@
               "tag": "baseball"
             },
             {
-              "title": "PG Georgia State Championship - Major, Marietta, GA (Apr 23-25, 2027)",
-              "summary": "The Major division state championship for ages 9U-14U will be held Apr 23-25 in Marietta, GA. Registration closes at 5 PM EST on Apr 16 unless a division fills up first, and unpaid teams will be removed.",
+              "title": "Youth baseball: For the Kids Classic, March 5-7",
+              "summary": "This Marietta, GA tournament takes place March 5-7, 2027, for 8U through 14U teams. Registration is set to close at 5 PM EST on Feb. 26, unless a division sells out first.",
               "url": "https://www.perfectgame.org",
               "areas": [
                 "all"
@@ -97,8 +97,8 @@
           "title": "Soccer",
           "items": [
             {
-              "title": "US Youth Soccer to join U.S. Soccer",
-              "summary": "U.S. Soccer and US Youth Soccer announced that US Youth Soccer will become part of U.S. Soccer. The stated aim is to bring the two organizations closer together and invest in strengthening soccer in America.",
+              "title": "U.S. Youth Soccer to become part of U.S. Soccer",
+              "summary": "U.S. Soccer and US Youth Soccer announced a historic integration that will bring US Youth Soccer into U.S. Soccer. The stated aim is to strengthen soccer in America by bringing the two organizations closer together.",
               "url": "https://www.georgiasoccer.org/news/",
               "areas": [
                 "all"
@@ -107,18 +107,8 @@
               "tag": "soccer"
             },
             {
-              "title": "PlayMetrics chosen as Georgia Soccer's membership and competition platform",
-              "summary": "Georgia Soccer has named PlayMetrics as its platform for running membership and competition operations. The association says the choice supports a modern, unified experience for its members.",
-              "url": "https://www.georgiasoccer.org/news/",
-              "areas": [
-                "all"
-              ],
-              "source": "Georgia Soccer news",
-              "tag": "soccer"
-            },
-            {
-              "title": "Maryland United girls college showcase set for February 2027",
-              "summary": "Maryland United FC is listed as host of a sanctioned girls invitational college showcase on Feb 6-7, 2027. Ian Abrey is named as tournament director, and the sanctioning documents are available through the listing.",
+              "title": "Girls college showcase set for early February 2027",
+              "summary": "Maryland United FC is listed as the organizer of a sanctioned girls' invitational college showcase on Feb 6-7, 2027. Ian Abrey is named as tournament director.",
               "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -127,8 +117,8 @@
               "tag": "soccer"
             },
             {
-              "title": "Maryland United boys college showcase scheduled for late February 2027",
-              "summary": "The boys invitational college showcase, hosted by Maryland United FC, is listed for Feb 20-21, 2027. Ian Abrey is the tournament director, and the sanctioning documents can be downloaded from the listing.",
+              "title": "Boys college showcase scheduled for Feb 20-21, 2027",
+              "summary": "A sanctioned boys' invitational college showcase run by Maryland United FC is on the calendar for Feb 20-21, 2027. The listing names Ian Abrey as tournament director.",
               "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -138,7 +128,7 @@
             },
             {
               "title": "Small-sided Spring Kickoff Classic planned for March 2027",
-              "summary": "Sandy Spring Soccer Club is listed as running a sanctioned small-sided Spring Kickoff Classic on March 13-14, 2027. Justin Reid is named as tournament director.",
+              "summary": "Sandy Spring Soccer Club's small-sided Spring Kickoff Classic is sanctioned for March 13-14, 2027. Justin Reid is listed as tournament director.",
               "url": "https://www.msysa.org/2026-2027-sanctioned-tournaments/",
               "areas": [
                 "all"
@@ -147,9 +137,9 @@
               "tag": "soccer"
             },
             {
-              "title": "New statewide South Carolina Premier Alliance for competitive youth soccer",
-              "summary": "SCYSA, Carolina Elite Soccer Academy and SC United FC have formed the South Carolina Premier Alliance, a statewide platform for competitive boys' and girls' teams that starts with the 2026\u20132027 season. It also serves as a qualifying league for State Cup, with a direct pathway to the National 1 League beginning in 2027\u20132028.",
-              "url": "https://www.southcarolinaunitedfc.com",
+              "title": "New South Carolina Premier Alliance for top youth soccer teams",
+              "summary": "SCYSA, Carolina Elite Soccer Academy and South Carolina United FC have formed the South Carolina Premier Alliance, a statewide competition platform for competitive boys' and girls' teams starting in the 2026\u20132027 season. It offers a route into the National 1 League, which sends top teams to the ECNL Conference League Playoffs, and sets shared standards for coaching education and club operations.",
+              "url": "https://www.scunitedfc.com/",
               "areas": [
                 "all"
               ],
@@ -157,9 +147,9 @@
               "tag": "soccer"
             },
             {
-              "title": "SC United FC names a Director of Player Performance and Analysis",
-              "summary": "The club has promoted Adrian Pinasco to a new leadership role overseeing video analysis, match evaluation, individual player feedback and performance data across its competitive pathway. He will work with Apex Performance to combine physical testing with the club's other player development measures.",
-              "url": "https://www.southcarolinaunitedfc.com",
+              "title": "SC United FC names Adrian Pinasco Director of Player Performance and Analysis",
+              "summary": "The club has promoted coach Adrian Pinasco to a new role overseeing video analysis, match evaluation and individual player feedback across its competitive teams. He will also work with Apex Performance to combine physical testing data with technical and tactical development.",
+              "url": "https://www.scunitedfc.com/",
               "areas": [
                 "all"
               ],
